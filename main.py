@@ -1,15 +1,12 @@
 import tkinter as tk
-from gui import AudioAnalyzerGUI
+from interfejs_graficzny import OknoAnalizatora
 
 
-def main():
-    root = tk.Tk()
-    
-    # Utworzenie głównej instancji aplikacji
-    app = AudioAnalyzerGUI(root)
-    
-    root.mainloop()
+def uruchom_program() -> None:
+    okno_glowne = tk.Tk()
+    OknoAnalizatora(okno_glowne)
+    okno_glowne.mainloop()
 
 
 if __name__ == "__main__":
-    main()
+    uruchom_program()
